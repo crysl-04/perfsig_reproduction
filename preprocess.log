@@ -1,0 +1,74 @@
+1617941607: tracing.SpanReceiverHost: Loaded SpanReceiver org.apache.htrace.impl.LocalFileSpanReceiver successfully.
+1617941607: tracing.SpanReceiverHost: Loaded SpanReceiver org.apache.htrace.impl.LocalFileSpanReceiver successfully.
+1617941607: ipc.CallQueueManager: Using callQueue class java.util.concurrent.LinkedBlockingQueue
+1617941607: ipc.Server: Starting Socket Reader #1 for port 46071
+1617941607: util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+1617941607: ipc.Server: IPC Server Responder: starting
+1617941607: ipc.Server: IPC Server listener on 46071: starting
+1617941608: client.RMProxy: Connecting to ResourceManager at /0.0.0.0:8032
+1617941608: input.FileInputFormat: Total input paths to process : 16
+1617941609: ipc.Server: Stopping server on 46071
+1617941609: ipc.Server: Stopping IPC Server listener on 46071
+1617941609: ipc.Server: Stopping IPC Server Responder
+1617941609: mapreduce.JobSubmitter: number of splits:16
+1617941609: mapreduce.JobSubmitter: Submitting tokens for job: job_1598481421677_0047
+1617941609: impl.YarnClientImpl: Submitted application application_1598481421677_0047
+1617941609: mapreduce.Job: The url to track the job: http://santaclara:8088/proxy/application_1598481421677_0047/
+1617941609: mapreduce.Job: Running job: job_1598481421677_0047
+1617941613: mapreduce.Job: Job job_1598481421677_0047 running in uber mode : false
+1617941613: mapreduce.Job:  map 0% reduce 0%
+1617941617: mapreduce.Job:  map 6% reduce 0%
+1617941619: tracing.SpanReceiverHost: Loaded SpanReceiver org.apache.htrace.impl.LocalFileSpanReceiver successfully.
+1617941619: ipc.CallQueueManager: Using callQueue class java.util.concurrent.LinkedBlockingQueue
+1617941619: ipc.Server: Starting Socket Reader #1 for port 40805
+1617941620: util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+1617941620: ipc.Server: IPC Server Responder: starting
+1617941620: ipc.Server: IPC Server listener on 40805: starting
+1617941621: mapreduce.Job:  map 13% reduce 0%
+1617941621: ipc.Server: Stopping server on 40805
+1617941621: ipc.Server: Stopping IPC Server listener on 40805
+1617941621: ipc.Server: Stopping IPC Server Responder
+1617941624: mapreduce.Job:  map 19% reduce 0%
+1617941627: mapreduce.Job:  map 25% reduce 0%
+1617941630: mapreduce.Job:  map 31% reduce 0%
+1617941632: tracing.SpanReceiverHost: Loaded SpanReceiver org.apache.htrace.impl.LocalFileSpanReceiver successfully.
+1617941632: ipc.CallQueueManager: Using callQueue class java.util.concurrent.LinkedBlockingQueue
+1617941632: ipc.Server: Starting Socket Reader #1 for port 46639
+1617941632: util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+1617941632: ipc.Server: IPC Server Responder: starting
+1617941632: ipc.Server: IPC Server listener on 46639: starting
+1617941633: mapreduce.Job:  map 38% reduce 0%
+1617941633: ipc.Server: Stopping server on 46639
+1617941633: ipc.Server: Stopping IPC Server listener on 46639
+1617941633: ipc.Server: Stopping IPC Server Responder
+1617941636: mapreduce.Job:  map 44% reduce 0%
+1617941639: mapreduce.Job:  map 50% reduce 0%
+1617941642: mapreduce.Job:  map 56% reduce 0%
+1617941644: tracing.SpanReceiverHost: Loaded SpanReceiver org.apache.htrace.impl.LocalFileSpanReceiver successfully.
+1617941644: ipc.CallQueueManager: Using callQueue class java.util.concurrent.LinkedBlockingQueue
+1617941644: ipc.Server: Starting Socket Reader #1 for port 46185
+1617941644: util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+1617941644: ipc.Server: IPC Server listener on 46185: starting
+1617941644: ipc.Server: IPC Server Responder: starting
+1617941645: ipc.Server: Stopping server on 46185
+1617941645: ipc.Server: Stopping IPC Server listener on 46185
+1617941645: ipc.Server: Stopping IPC Server Responder
+1617941645: mapreduce.Job:  map 63% reduce 0%
+1617941648: mapreduce.Job:  map 69% reduce 0%
+1617941651: mapreduce.Job:  map 75% reduce 0%
+1617941654: mapreduce.Job:  map 81% reduce 0%
+1617941656: tracing.SpanReceiverHost: Loaded SpanReceiver org.apache.htrace.impl.LocalFileSpanReceiver successfully.
+1617941656: ipc.CallQueueManager: Using callQueue class java.util.concurrent.LinkedBlockingQueue
+1617941656: ipc.Server: Starting Socket Reader #1 for port 34013
+1617941656: util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+1617941656: ipc.Server: IPC Server Responder: starting
+1617941656: ipc.Server: IPC Server listener on 34013: starting
+1617941657: ipc.Server: Stopping server on 34013
+1617941657: ipc.Server: Stopping IPC Server listener on 34013
+1617941657: ipc.Server: Stopping IPC Server Responder
+1617941657: mapreduce.Job:  map 88% reduce 0%
+1617941660: mapreduce.Job:  map 94% reduce 0%
+1617941663: mapreduce.Job:  map 100% reduce 0%
+1617941666: mapreduce.Job:  map 100% reduce 100%
+1617941666: mapreduce.Job: Job job_1598481421677_0047 completed successfully
+1617941666: mapreduce.Job: Counters: 49
