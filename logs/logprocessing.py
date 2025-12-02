@@ -26,7 +26,7 @@ from hbaseprocessing import hbaseprocess
 from hbaseprocessing import dbvar
 
 def preprocess():
-	filepath = "/Users/Jingzhu/Documents/ExtractSignature/logs/hadoop9106/9106-normal.log"
+	filepath = "logs/hadoop9106/9106-normal.log"
 	f = open(filepath, "r")
 	lines = f.readlines()
 	logentries = []
