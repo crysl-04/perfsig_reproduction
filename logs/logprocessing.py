@@ -15,15 +15,13 @@ from sklearn_som.som import SOM
   
 from sklearn.feature_extraction.text import CountVectorizer
 
-from hdp import gettopics
-
-from dbidf import dbidf
-
-from dbidf import dbemb
-
-from hbaseprocessing import hbaseprocess
-
-from hbaseprocessing import dbvar
+# Commented out - these modules don't exist in the project
+# Uncomment if you have these custom modules
+# from hdp import gettopics
+# from dbidf import dbidf
+# from dbidf import dbemb
+# from hbaseprocessing import hbaseprocess
+# from hbaseprocessing import dbvar
 
 def preprocess():
 	filepath = "logs/hadoop9106/9106-normal.log"
@@ -514,5 +512,3 @@ if __name__ == "__main__":
 	# labels = dbemb(wordemb, logentries)
 
 	frequentPattern(logtemplate, timepoint, labels)
-	
-
