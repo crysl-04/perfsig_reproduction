@@ -5,7 +5,7 @@ import pickle
 workloadstart = 1619203948000 # 14:52:28
 workloadend = 1619204018000 # 14:53:38
 
-f = open("17341.out")
+f = open("logs/hbase17341/17341.out")
 lines = f.readlines()
 starttime = []
 functionname = []
@@ -59,15 +59,5 @@ for funcname in timevector:
     print (funcname)
     print (timevector[funcname])
 
-with open('functimevector-17341.pickle', 'wb') as handle:
+with open('logs/hbase17341/functimevector-17341.pickle', 'wb') as handle:
     pickle.dump(timevector, handle, protocol=pickle.HIGHEST_PROTOCOL)
-
-
-   
-
-
-
-
-
-
-

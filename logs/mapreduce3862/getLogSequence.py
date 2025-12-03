@@ -24,7 +24,7 @@ for i in range(len(start)):
 
 print (timevector)
 
-with open('logseq-3862.pickle', 'wb') as handle:
+with open('logs/mapreduce3862/logseq-3862.pickle', 'wb') as handle:
     pickle.dump(timevector, handle, protocol=pickle.HIGHEST_PROTOCOL)
 
 x_values=list(range(workstart, workend, interval))
@@ -38,4 +38,6 @@ ax.set_ylabel("Log sequence's total execetion time", fontsize=30)
 ax.legend(loc = "best")
 plt.xticks(fontsize=20)
 plt.yticks(fontsize=20)
+plt.savefig('logs/mapreduce3862/logsequence_timeseries.png', dpi=300, bbox_inches='tight')
+print("Figure saved to: logs/mapreduce3862/logsequence_timeseries.png")
 plt.show()

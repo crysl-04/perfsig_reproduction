@@ -54,7 +54,7 @@ pip install editdistance distance prefixspan gensim sklearn-som
 
 ```bash
 # 使用清华源
-pip install -i https://pypi.tuna.tsinghua.edu.cn/simple editdistance distance prefixspan gensim sklearn-som hdp hplda nltk pandas numpy scikit-learn
+pip install -i https://pypi.tuna.tsinghua.edu.cn/simple editdistance distance prefixspan gensim sklearn-som hdp hplda nltk pandas numpy scikit-learn matplotlib Jpype1
 
 # 或使用阿里源
 pip install -i https://mirrors.aliyun.com/pypi/simple/ editdistance distance prefixspan gensim sklearn-som
