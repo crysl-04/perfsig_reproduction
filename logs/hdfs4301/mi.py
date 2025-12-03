@@ -3,7 +3,7 @@ import csv
 import pickle
 from sklearn import linear_model
 from scipy import signal
-from jpype import *
+# from jpype import *
 import random
 import math
 from sklearn import metrics
@@ -23,11 +23,11 @@ workloadend = 1618537361000 # 21:42:41
 interval = 1000 # sampling interval 1s
 
 #read log sequence
-with open('logseq-4301.pickle', 'rb') as handle:
+with open('logs/hdfs4301/logseq-4301.pickle', 'rb') as handle:
     logseq = pickle.load(handle)
 
 # read function call time vector
-with open('functimevector-4301.pickle', 'rb') as handle:
+with open('logs/hdfs4301/functimevector-4301.pickle', 'rb') as handle:
     functimevec = pickle.load(handle)
 
 timevector = []
@@ -141,6 +141,9 @@ ax.set_xlabel("Timestamp", fontsize=30)
 ax.set_ylabel("Time vectors (ms)", fontsize=30)
 plt.xticks(fontsize=20)
 plt.yticks(fontsize=20)
+# 保存图片
+plt.savefig('logs/hdfs4301/causal_analysis_result.png', dpi=300, bbox_inches='tight')
+print("图片已保存到 logs/hdfs4301/causal_analysis_result.png")
 plt.show()
 
 

@@ -5,7 +5,7 @@ import pickle
 workloadstart = 1618537281000 # 21:41:21
 workloadend = 1618537361000 # 21:42:41
 
-f = open("1490.out")
+f = open("logs/hdfs4301/1490.out")
 lines = f.readlines()
 starttime = []
 functionname = []
@@ -59,7 +59,7 @@ for funcname in timevector:
     print (funcname)
     print (timevector[funcname])
 
-with open('functimevector-4301.pickle', 'wb') as handle:
+with open('logs/hdfs4301/functimevector-4301.pickle', 'wb') as handle:
     pickle.dump(timevector, handle, protocol=pickle.HIGHEST_PROTOCOL)
 
 
