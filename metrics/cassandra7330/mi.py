@@ -3,7 +3,6 @@ import csv
 import pickle
 from sklearn import linear_model
 from scipy import signal
-from jpype import *
 import random
 import math
 from sklearn import metrics
@@ -201,7 +200,8 @@ ax.set_xlabel("Time(s)", fontsize = 20)
 ax.set_ylabel("CPU utilization(%)", fontsize = 20)
 ax.tick_params(labelsize=20)
 # ax.set_ylabel("Time vectors of functions")
-plt.show()
+plt.savefig('cassandra7330-cpu_analysis.png')
+plt.close()
 
 
 

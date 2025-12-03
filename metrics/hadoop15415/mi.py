@@ -3,7 +3,6 @@ import csv
 import pickle
 from sklearn import linear_model
 from scipy import signal
-from jpype import *
 import random
 import math
 from sklearn import metrics
@@ -200,7 +199,8 @@ ax.set_position([box.x0, box.y0, box.width, box.height * 0.5])
 legend = ax.legend(loc='center left', bbox_to_anchor=(0.16, 1.2), ncol=2)
 plt.setp(plt.gca().get_legend().get_texts(), fontsize='25')
 
-plt.show()
+plt.savefig('hadoop15415-cpu_analysis.png')
+plt.close()
 
 
 

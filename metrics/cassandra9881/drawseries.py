@@ -28,7 +28,8 @@ ax.xaxis.set_major_locator(ticker.MultipleLocator(tick_spacing))
 ax.set_xlabel("Time")
 ax.set_ylabel("CPU Utilization")
 ax.legend(loc = "best")
-plt.show()
+plt.savefig('cassandra9881-cpu_series.png')
+plt.close()
 
 with open('9881-cpu.csv', 'w', newline='') as csvfile:
 	fieldnames = ['time', 'CPU']

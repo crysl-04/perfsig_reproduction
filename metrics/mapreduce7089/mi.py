@@ -3,7 +3,6 @@ import csv
 import pickle
 from sklearn import linear_model
 from scipy import signal
-from jpype import *
 import random
 import math
 from sklearn import metrics
@@ -188,7 +187,8 @@ ax.xaxis.set_major_locator(ticker.MultipleLocator(tick_spacing))
 ax.set_xlabel("Time(s)")
 ax.set_ylabel("CPU utilization")
 # ax.set_ylabel("Time vectors of functions")
-plt.show()
+plt.savefig('mapreduce7089-cpu_analysis.png')
+plt.close()
 
 
 

@@ -31,7 +31,8 @@ ax.xaxis.set_major_locator(ticker.MultipleLocator(tick_spacing))
 ax.set_xlabel("Time")
 ax.set_ylabel("CPU Utilization")
 ax.legend(loc = "best")
-plt.show()
+plt.savefig('hadoop6133-cpu_series.png')
+plt.close()
 
 with open('hadoop6133-cpu.csv', 'w', newline='') as csvfile:
 	fieldnames = ['time', 'CPU']

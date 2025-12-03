@@ -31,7 +31,8 @@ ax.xaxis.set_major_locator(ticker.MultipleLocator(tick_spacing))
 ax.set_xlabel("Time")
 ax.set_ylabel("CPU Utilization")
 ax.legend(loc = "best")
-plt.show()
+plt.savefig('mapreduce7089-cpu_series.png')
+plt.close()
 
 with open('mapreduce7089-cpu.csv', 'w', newline='') as csvfile:
 	fieldnames = ['time', 'CPU']

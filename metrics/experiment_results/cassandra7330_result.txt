@@ -1,0 +1,790 @@
+实验名称: cassandra7330
+开始时间: 2025-12-03 15:57:21
+结束时间: 2025-12-03 15:57:25
+状态: success
+
+步骤: drawseries.py
+状态: success
+输出:
+[1621005713, 1621005714, 1621005715, 1621005716, 1621005717, 1621005718, 1621005719, 1621005720, 1621005721, 1621005722, 1621005723, 1621005724, 1621005725, 1621005726, 1621005727, 1621005728, 1621005729, 1621005730, 1621005731, 1621005732, 1621005733, 1621005734, 1621005735, 1621005736, 1621005737, 1621005738, 1621005739, 1621005740, 1621005741, 1621005742, 1621005743, 1621005744, 1621005745, 1621005746, 1621005747, 1621005748, 1621005749, 1621005750, 1621005751, 1621005752, 1621005753, 1621005754, 1621005755, 1621005756, 1621005757, 1621005758, 1621005759, 1621005760, 1621005761, 1621005762, 1621005763, 1621005764, 1621005765, 1621005766, 1621005767, 1621005768, 1621005769, 1621005770, 1621005771, 1621005772, 1621005773, 1621005774, 1621005775, 1621005776, 1621005777, 1621005778, 1621005779, 1621005780, 1621005781, 1621005782, 1621005783, 1621005784, 1621005785, 1621005786, 1621005787, 1621005788, 1621005789, 1621005790, 1621005791, 1621005792, 1621005793, 1621005794, 1621005795, 1621005796, 1621005797, 1621005798, 1621005799, 1621005800, 1621005801, 1621005802, 1621005803, 1621005804, 1621005805, 1621005806, 1621005807, 1621005808, 1621005809, 1621005810, 1621005811, 1621005812, 1621005813, 1621005814, 1621005815, 1621005816, 1621005817, 1621005818, 1621005819, 1621005820, 1621005821, 1621005822, 1621005823, 1621005824, 1621005825, 1621005826, 1621005827, 1621005828, 1621005829, 1621005830, 1621005831, 1621005832, 1621005833, 1621005834, 1621005835, 1621005836, 1621005837, 1621005838, 1621005839, 1621005840]
+[38.2, 38.2, 10.5, 20.5, 48.0, 30.6, 7.5, 7.5, 4.5, 19.9, 4.2, 4.5, 4.4, 14.8, 45.0, 58.4, 12.7, 6.2, 5.2, 4.3, 5.2, 5.3, 4.7, 3.3, 27.0, 39.7, 12.3, 5.7, 13.4, 62.8, 43.4, 7.5, 5.2, 43.5, 19.3, 36.7, 27.4, 9.2, 7.2, 4.5, 4.0, 4.2, 3.5, 10.5, 54.9, 15.3, 39.2, 11.5, 6.7, 8.2, 3.7, 4.5, 3.5, 4.0, 3.7, 3.7, 27.7, 35.3, 48.3, 18.2, 6.7, 14.9, 20.0, 9.5, 32.2, 29.4, 10.8, 48.0, 29.6, 49.5, 56.4, 45.4, 51.7, 55.7, 58.7, 58.1, 67.3, 65.2, 77.0, 80.6, 77.2, 71.1, 61.5, 69.4, 60.8, 61.7, 73.8, 66.0, 64.4, 64.2, 80.7, 81.3, 71.1, 64.1, 58.0, 60.5, 65.8, 65.0, 63.0, 80.3, 70.1, 63.4, 64.8, 65.9, 58.6, 63.8, 60.3, 58.1, 66.5, 74.7, 74.7, 64.4, 65.3, 62.3, 76.4, 63.3, 62.0, 56.5, 56.2, 79.7, 73.5, 66.4, 62.9, 63.5, 62.5, 79.6, 69.0, 60.4]
+
+
+==================================================
+
+步骤: dappertrace.py
+状态: success
+输出:
+{'traceId': '8afdc9386cbe5679', 'id': '8afdc9386cbe5679', 'kind': 'CLIENT', 'name': 'insert into cassandra_zipkin_example.users (email, name) values (?, ?) if not exists', 'timestamp': 1621005728755000, 'duration': 27000, 'localEndpoint': {'serviceName': 'cassandra zipkin example', 'ipv4': '192.168.1.17'}}
+insert into cassandra_zipkin_example.users (email, name) values (?, ?) if not exists
+1621005728755000
+27000
+{'traceId': '8afdc9386cbe5679', 'parentId': '8afdc9386cbe5679', 'id': 'e94d945c1e0de6aa', 'kind': 'CLIENT', 'name': 'executing single-partition query on paxos [sharedpool-worker-2]', 'timestamp': 1621005728768000, 'duration': 24, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+executing single-partition query on paxos [sharedpool-worker-2]
+1621005728768000
+24
+{'traceId': '8afdc9386cbe5679', 'parentId': '8afdc9386cbe5679', 'id': '750cd8f81919c478', 'kind': 'CLIENT', 'name': 'acquiring sstable references [sharedpool-worker-2]', 'timestamp': 1621005728768001, 'duration': 25, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+acquiring sstable references [sharedpool-worker-2]
+1621005728768001
+25
+{'traceId': '8afdc9386cbe5679', 'parentId': '8afdc9386cbe5679', 'id': '8abda157b3e87f72', 'kind': 'CLIENT', 'name': 'merging memtable contents [sharedpool-worker-2]', 'timestamp': 1621005728768002, 'duration': 261, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+merging memtable contents [sharedpool-worker-2]
+1621005728768002
+261
+{'traceId': '8afdc9386cbe5679', 'parentId': '8afdc9386cbe5679', 'id': 'd9930940fa109eb4', 'kind': 'CLIENT', 'name': 'key cache hit for sstable 2 [sharedpool-worker-2]', 'timestamp': 1621005728768003, 'duration': 437, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+key cache hit for sstable 2 [sharedpool-worker-2]
+1621005728768003
+437
+{'traceId': '8afdc9386cbe5679', 'parentId': '8afdc9386cbe5679', 'id': 'c50a8c06d08343aa', 'kind': 'CLIENT', 'name': 'read 1 live and 0 tombstone cells [sharedpool-worker-2]', 'timestamp': 1621005728768004, 'duration': 250, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+read 1 live and 0 tombstone cells [sharedpool-worker-2]
+1621005728768004
+250
+{'traceId': '8afdc9386cbe5679', 'parentId': '8afdc9386cbe5679', 'id': '6753fb1f3b699567', 'kind': 'CLIENT', 'name': 'promising ballot 25ecb1e0-b4c8-11eb-9b75-bdb8f372296f [sharedpool-worker-2]', 'timestamp': 1621005728769000, 'duration': 301, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+promising ballot 25ecb1e0-b4c8-11eb-9b75-bdb8f372296f [sharedpool-worker-2]
+1621005728769000
+301
+{'traceId': '8afdc9386cbe5679', 'parentId': '8afdc9386cbe5679', 'id': 'c45345b212330f68', 'kind': 'CLIENT', 'name': 'appending to commitlog [sharedpool-worker-2]', 'timestamp': 1621005728769001, 'duration': 224, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+appending to commitlog [sharedpool-worker-2]
+1621005728769001
+224
+{'traceId': '8afdc9386cbe5679', 'parentId': '8afdc9386cbe5679', 'id': '02430393bb735a05', 'kind': 'CLIENT', 'name': 'adding to paxos memtable [sharedpool-worker-2]', 'timestamp': 1621005728769002, 'duration': 1180, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+adding to paxos memtable [sharedpool-worker-2]
+1621005728769002
+1180
+{'traceId': '8afdc9386cbe5679', 'parentId': '8afdc9386cbe5679', 'id': '205e49d84f878ec9', 'kind': 'CLIENT', 'name': 'sending paxos_prepare message to localhost/127.0.0.1 [messagingservice-outgoing-localhost/127.0.0.1]', 'timestamp': 1621005728767001, 'duration': 2942, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+sending paxos_prepare message to localhost/127.0.0.1 [messagingservice-outgoing-localhost/127.0.0.1]
+1621005728767001
+2942
+{'traceId': '8afdc9386cbe5679', 'parentId': '8afdc9386cbe5679', 'id': '6f6c6f99f8a91651', 'kind': 'CLIENT', 'name': 'paxos_prepare message received from /127.0.0.1 [messagingservice-incoming-/127.0.0.1]', 'timestamp': 1621005728767002, 'duration': 3100, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+paxos_prepare message received from /127.0.0.1 [messagingservice-incoming-/127.0.0.1]
+1621005728767002
+3100
+{'traceId': '8afdc9386cbe5679', 'parentId': '8afdc9386cbe5679', 'id': '9ef1d3d1c0b0e640', 'kind': 'CLIENT', 'name': 'preparing 25ecb1e0-b4c8-11eb-9b75-bdb8f372296f [sharedpool-worker-1]', 'timestamp': 1621005728767000, 'duration': 4428, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+preparing 25ecb1e0-b4c8-11eb-9b75-bdb8f372296f [sharedpool-worker-1]
+1621005728767000
+4428
+{'traceId': '8afdc9386cbe5679', 'id': '8afdc9386cbe5679', 'kind': 'SERVER', 'name': 'query', 'timestamp': 1621005728766000, 'duration': 6393, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}, 'tags': {'client': '/127.0.0.1', 'coordinator': 'localhost/127.0.0.1', 'request': 'Execute CQL3 prepared query', 'sessionId': '25ecb1e0-b4c8-11eb-9b75-bdb8f372296f', 'started_at': '2021-05-14T15:22:08.766Z'}}
+query
+1621005728766000
+6393
+{'traceId': '8afdc9386cbe5679', 'parentId': '8afdc9386cbe5679', 'id': 'f17d9f812c438de4', 'kind': 'CLIENT', 'name': 'processing response from /127.0.0.1 [sharedpool-worker-2]', 'timestamp': 1621005728771000, 'duration': 652, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+processing response from /127.0.0.1 [sharedpool-worker-2]
+1621005728771000
+652
+{'traceId': '8afdc9386cbe5679', 'parentId': '8afdc9386cbe5679', 'id': 'f7d61382f535515b', 'kind': 'CLIENT', 'name': 'executing single-partition query on users [sharedpool-worker-2]', 'timestamp': 1621005728771002, 'duration': 7, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+executing single-partition query on users [sharedpool-worker-2]
+1621005728771002
+7
+{'traceId': '8afdc9386cbe5679', 'parentId': '8afdc9386cbe5679', 'id': '6b63460fe81509c6', 'kind': 'CLIENT', 'name': 'acquiring sstable references [sharedpool-worker-2]', 'timestamp': 1621005728771003, 'duration': 83, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+acquiring sstable references [sharedpool-worker-2]
+1621005728771003
+83
+{'traceId': '8afdc9386cbe5679', 'parentId': '8afdc9386cbe5679', 'id': '7bd1c2c512691bb3', 'kind': 'CLIENT', 'name': 'skipped 0/0 non-slice-intersecting sstables, included 0 due to tombstones [sharedpool-worker-2]', 'timestamp': 1621005728771004, 'duration': 175, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+skipped 0/0 non-slice-intersecting sstables, included 0 due to tombstones [sharedpool-worker-2]
+1621005728771004
+175
+{'traceId': '8afdc9386cbe5679', 'parentId': '8afdc9386cbe5679', 'id': '85575fdb95620727', 'kind': 'CLIENT', 'name': 'reading existing values for cas precondition [sharedpool-worker-1]', 'timestamp': 1621005728771001, 'duration': 1078, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+reading existing values for cas precondition [sharedpool-worker-1]
+1621005728771001
+1078
+{'traceId': '8afdc9386cbe5679', 'parentId': '8afdc9386cbe5679', 'id': '1a495366313522af', 'kind': 'CLIENT', 'name': 'merged data from memtables and 0 sstables [sharedpool-worker-2]', 'timestamp': 1621005728772000, 'duration': 63, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+merged data from memtables and 0 sstables [sharedpool-worker-2]
+1621005728772000
+63
+{'traceId': '8afdc9386cbe5679', 'parentId': '8afdc9386cbe5679', 'id': 'e3e8e573dae62347', 'kind': 'CLIENT', 'name': 'read 1 live and 0 tombstone cells [sharedpool-worker-2]', 'timestamp': 1621005728772001, 'duration': 31, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+read 1 live and 0 tombstone cells [sharedpool-worker-2]
+1621005728772001
+31
+{'traceId': '430be2643f7ffb4e', 'id': '430be2643f7ffb4e', 'kind': 'CLIENT', 'name': 'insert into cassandra_zipkin_example.users (email, name) values (?, ?) if not exists', 'timestamp': 1621005714358000, 'duration': 26000, 'localEndpoint': {'serviceName': 'cassandra zipkin example', 'ipv4': '192.168.1.17'}}
+insert into cassandra_zipkin_example.users (email, name) values (?, ?) if not exists
+1621005714358000
+26000
+{'traceId': '430be2643f7ffb4e', 'parentId': '430be2643f7ffb4e', 'id': '7bc196106714478d', 'kind': 'CLIENT', 'name': 'executing single-partition query on paxos [sharedpool-worker-2]', 'timestamp': 1621005714370001, 'duration': 19, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+executing single-partition query on paxos [sharedpool-worker-2]
+1621005714370001
+19
+{'traceId': '430be2643f7ffb4e', 'parentId': '430be2643f7ffb4e', 'id': '4fdd77ebee3b85ae', 'kind': 'CLIENT', 'name': 'paxos_prepare message received from /127.0.0.1 [messagingservice-incoming-/127.0.0.1]', 'timestamp': 1621005714370000, 'duration': 4114, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+paxos_prepare message received from /127.0.0.1 [messagingservice-incoming-/127.0.0.1]
+1621005714370000
+4114
+{'traceId': '430be2643f7ffb4e', 'parentId': '430be2643f7ffb4e', 'id': '1c4bfe806e9b9390', 'kind': 'CLIENT', 'name': 'acquiring sstable references [sharedpool-worker-2]', 'timestamp': 1621005714371000, 'duration': 29, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+acquiring sstable references [sharedpool-worker-2]
+1621005714371000
+29
+{'traceId': '430be2643f7ffb4e', 'parentId': '430be2643f7ffb4e', 'id': '7d8eb8e9f52a12fe', 'kind': 'CLIENT', 'name': 'merging memtable contents [sharedpool-worker-2]', 'timestamp': 1621005714371001, 'duration': 213, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+merging memtable contents [sharedpool-worker-2]
+1621005714371001
+213
+{'traceId': '430be2643f7ffb4e', 'parentId': '430be2643f7ffb4e', 'id': 'cf4e8dbcf96a1b02', 'kind': 'CLIENT', 'name': 'key cache hit for sstable 2 [sharedpool-worker-2]', 'timestamp': 1621005714371002, 'duration': 466, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+key cache hit for sstable 2 [sharedpool-worker-2]
+1621005714371002
+466
+{'traceId': '430be2643f7ffb4e', 'parentId': '430be2643f7ffb4e', 'id': 'a63a92cc6bb00fdc', 'kind': 'CLIENT', 'name': 'read 1 live and 0 tombstone cells [sharedpool-worker-2]', 'timestamp': 1621005714371003, 'duration': 304, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+read 1 live and 0 tombstone cells [sharedpool-worker-2]
+1621005714371003
+304
+{'traceId': '430be2643f7ffb4e', 'parentId': '430be2643f7ffb4e', 'id': 'e54ed688fb06abf9', 'kind': 'CLIENT', 'name': 'promising ballot 1d5794f0-b4c8-11eb-9b75-bdb8f372296f [sharedpool-worker-2]', 'timestamp': 1621005714372000, 'duration': 284, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+promising ballot 1d5794f0-b4c8-11eb-9b75-bdb8f372296f [sharedpool-worker-2]
+1621005714372000
+284
+{'traceId': '430be2643f7ffb4e', 'parentId': '430be2643f7ffb4e', 'id': '6379389e83cb588f', 'kind': 'CLIENT', 'name': 'appending to commitlog [sharedpool-worker-2]', 'timestamp': 1621005714372001, 'duration': 312, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+appending to commitlog [sharedpool-worker-2]
+1621005714372001
+312
+{'traceId': '430be2643f7ffb4e', 'parentId': '430be2643f7ffb4e', 'id': '508802b7d5f09480', 'kind': 'CLIENT', 'name': 'adding to paxos memtable [sharedpool-worker-2]', 'timestamp': 1621005714372002, 'duration': 1771, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+adding to paxos memtable [sharedpool-worker-2]
+1621005714372002
+1771
+{'traceId': '430be2643f7ffb4e', 'parentId': '430be2643f7ffb4e', 'id': 'd19a3ad6edfe911a', 'kind': 'CLIENT', 'name': 'sending paxos_prepare message to localhost/127.0.0.1 [messagingservice-outgoing-localhost/127.0.0.1]', 'timestamp': 1621005714369000, 'duration': 4180, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+sending paxos_prepare message to localhost/127.0.0.1 [messagingservice-outgoing-localhost/127.0.0.1]
+1621005714369000
+4180
+{'traceId': '430be2643f7ffb4e', 'id': '430be2643f7ffb4e', 'kind': 'SERVER', 'name': 'query', 'timestamp': 1621005714365000, 'duration': 15281, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}, 'tags': {'client': '/127.0.0.1', 'coordinator': 'localhost/127.0.0.1', 'request': 'Execute CQL3 prepared query', 'sessionId': '1d5746d0-b4c8-11eb-9b75-bdb8f372296f', 'started_at': '2021-05-14T15:21:54.365Z'}}
+query
+1621005714365000
+15281
+{'traceId': '430be2643f7ffb4e', 'parentId': '430be2643f7ffb4e', 'id': '691d67c0c151988a', 'kind': 'CLIENT', 'name': 'preparing 1d5794f0-b4c8-11eb-9b75-bdb8f372296f [sharedpool-worker-1]', 'timestamp': 1621005714367000, 'duration': 8239, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+preparing 1d5794f0-b4c8-11eb-9b75-bdb8f372296f [sharedpool-worker-1]
+1621005714367000
+8239
+{'traceId': '430be2643f7ffb4e', 'parentId': '430be2643f7ffb4e', 'id': '6b2d84dbd3400688', 'kind': 'CLIENT', 'name': 'processing response from /127.0.0.1 [sharedpool-worker-2]', 'timestamp': 1621005714374001, 'duration': 1780, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+processing response from /127.0.0.1 [sharedpool-worker-2]
+1621005714374001
+1780
+{'traceId': '430be2643f7ffb4e', 'parentId': '430be2643f7ffb4e', 'id': '0d8af4e6755ddf5a', 'kind': 'CLIENT', 'name': 'executing single-partition query on users [sharedpool-worker-2]', 'timestamp': 1621005714376001, 'duration': 9, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+executing single-partition query on users [sharedpool-worker-2]
+1621005714376001
+9
+{'traceId': '430be2643f7ffb4e', 'parentId': '430be2643f7ffb4e', 'id': '0445e23ede18f84f', 'kind': 'CLIENT', 'name': 'acquiring sstable references [sharedpool-worker-2]', 'timestamp': 1621005714376002, 'duration': 212, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+acquiring sstable references [sharedpool-worker-2]
+1621005714376002
+212
+{'traceId': '430be2643f7ffb4e', 'parentId': '430be2643f7ffb4e', 'id': '4320532ac969017a', 'kind': 'CLIENT', 'name': 'skipped 0/0 non-slice-intersecting sstables, included 0 due to tombstones [sharedpool-worker-2]', 'timestamp': 1621005714376003, 'duration': 286, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+skipped 0/0 non-slice-intersecting sstables, included 0 due to tombstones [sharedpool-worker-2]
+1621005714376003
+286
+{'traceId': '430be2643f7ffb4e', 'parentId': '430be2643f7ffb4e', 'id': '14210c7f6682d75b', 'kind': 'CLIENT', 'name': 'reading existing values for cas precondition [sharedpool-worker-1]', 'timestamp': 1621005714376000, 'duration': 1533, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+reading existing values for cas precondition [sharedpool-worker-1]
+1621005714376000
+1533
+{'traceId': '430be2643f7ffb4e', 'parentId': '430be2643f7ffb4e', 'id': '695b85f96fa83ebc', 'kind': 'CLIENT', 'name': 'merged data from memtables and 0 sstables [sharedpool-worker-2]', 'timestamp': 1621005714377000, 'duration': 208, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+merged data from memtables and 0 sstables [sharedpool-worker-2]
+1621005714377000
+208
+{'traceId': '430be2643f7ffb4e', 'parentId': '430be2643f7ffb4e', 'id': '2de789791638f147', 'kind': 'CLIENT', 'name': 'read 1 live and 0 tombstone cells [sharedpool-worker-2]', 'timestamp': 1621005714377001, 'duration': 24, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+read 1 live and 0 tombstone cells [sharedpool-worker-2]
+1621005714377001
+24
+{'traceId': '9359c6f6159ed4af', 'id': '9359c6f6159ed4af', 'kind': 'CLIENT', 'name': 'insert into cassandra_zipkin_example.users (email, name) values (?, ?) if not exists', 'timestamp': 1621005757942000, 'duration': 22000, 'localEndpoint': {'serviceName': 'cassandra zipkin example', 'ipv4': '192.168.1.17'}}
+insert into cassandra_zipkin_example.users (email, name) values (?, ?) if not exists
+1621005757942000
+22000
+{'traceId': '9359c6f6159ed4af', 'parentId': '9359c6f6159ed4af', 'id': '0e49ae19ef793c79', 'kind': 'CLIENT', 'name': 'executing single-partition query on paxos [sharedpool-worker-1]', 'timestamp': 1621005757952001, 'duration': 17, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+executing single-partition query on paxos [sharedpool-worker-1]
+1621005757952001
+17
+{'traceId': '9359c6f6159ed4af', 'parentId': '9359c6f6159ed4af', 'id': '94762c2c5836604d', 'kind': 'CLIENT', 'name': 'acquiring sstable references [sharedpool-worker-1]', 'timestamp': 1621005757952002, 'duration': 18, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+acquiring sstable references [sharedpool-worker-1]
+1621005757952002
+18
+{'traceId': '9359c6f6159ed4af', 'parentId': '9359c6f6159ed4af', 'id': '0b8b8c5fa4f8571f', 'kind': 'CLIENT', 'name': 'merging memtable contents [sharedpool-worker-1]', 'timestamp': 1621005757952003, 'duration': 186, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+merging memtable contents [sharedpool-worker-1]
+1621005757952003
+186
+{'traceId': '9359c6f6159ed4af', 'parentId': '9359c6f6159ed4af', 'id': 'b34d2a4f4910f21d', 'kind': 'CLIENT', 'name': 'key cache hit for sstable 2 [sharedpool-worker-1]', 'timestamp': 1621005757952004, 'duration': 409, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+key cache hit for sstable 2 [sharedpool-worker-1]
+1621005757952004
+409
+{'traceId': '9359c6f6159ed4af', 'parentId': '9359c6f6159ed4af', 'id': '76423efbc1ba58cc', 'kind': 'CLIENT', 'name': 'paxos_prepare message received from /127.0.0.1 [messagingservice-incoming-/127.0.0.1]', 'timestamp': 1621005757952000, 'duration': 2888, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+paxos_prepare message received from /127.0.0.1 [messagingservice-incoming-/127.0.0.1]
+1621005757952000
+2888
+{'traceId': '9359c6f6159ed4af', 'parentId': '9359c6f6159ed4af', 'id': '2b4afbcea54979a7', 'kind': 'CLIENT', 'name': 'read 1 live and 0 tombstone cells [sharedpool-worker-1]', 'timestamp': 1621005757953000, 'duration': 217, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+read 1 live and 0 tombstone cells [sharedpool-worker-1]
+1621005757953000
+217
+{'traceId': '9359c6f6159ed4af', 'parentId': '9359c6f6159ed4af', 'id': '378c250093ea8e70', 'kind': 'CLIENT', 'name': 'promising ballot 3751f8f0-b4c8-11eb-9b75-bdb8f372296f [sharedpool-worker-1]', 'timestamp': 1621005757953001, 'duration': 214, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+promising ballot 3751f8f0-b4c8-11eb-9b75-bdb8f372296f [sharedpool-worker-1]
+1621005757953001
+214
+{'traceId': '9359c6f6159ed4af', 'parentId': '9359c6f6159ed4af', 'id': '798a2fbe294ec0e9', 'kind': 'CLIENT', 'name': 'appending to commitlog [sharedpool-worker-1]', 'timestamp': 1621005757953002, 'duration': 207, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+appending to commitlog [sharedpool-worker-1]
+1621005757953002
+207
+{'traceId': '9359c6f6159ed4af', 'parentId': '9359c6f6159ed4af', 'id': 'fd010fcded58f045', 'kind': 'CLIENT', 'name': 'adding to paxos memtable [sharedpool-worker-1]', 'timestamp': 1621005757953003, 'duration': 1226, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+adding to paxos memtable [sharedpool-worker-1]
+1621005757953003
+1226
+{'traceId': '9359c6f6159ed4af', 'parentId': '9359c6f6159ed4af', 'id': 'd65a218ba053c368', 'kind': 'CLIENT', 'name': 'sending paxos_prepare message to localhost/127.0.0.1 [messagingservice-outgoing-localhost/127.0.0.1]', 'timestamp': 1621005757951002, 'duration': 2678, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+sending paxos_prepare message to localhost/127.0.0.1 [messagingservice-outgoing-localhost/127.0.0.1]
+1621005757951002
+2678
+{'traceId': '9359c6f6159ed4af', 'id': '9359c6f6159ed4af', 'kind': 'SERVER', 'name': 'query', 'timestamp': 1621005757951000, 'duration': 8406, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}, 'tags': {'client': '/127.0.0.1', 'coordinator': 'localhost/127.0.0.1', 'request': 'Execute CQL3 prepared query', 'sessionId': '3751f8f0-b4c8-11eb-9b75-bdb8f372296f', 'started_at': '2021-05-14T15:22:37.951Z'}}
+query
+1621005757951000
+8406
+{'traceId': '9359c6f6159ed4af', 'parentId': '9359c6f6159ed4af', 'id': '0aeefc90b5396bfd', 'kind': 'CLIENT', 'name': 'preparing 3751f8f0-b4c8-11eb-9b75-bdb8f372296f [sharedpool-worker-3]', 'timestamp': 1621005757951001, 'duration': 4739, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+preparing 3751f8f0-b4c8-11eb-9b75-bdb8f372296f [sharedpool-worker-3]
+1621005757951001
+4739
+{'traceId': '9359c6f6159ed4af', 'parentId': '9359c6f6159ed4af', 'id': '6f37f50ed2f86edb', 'kind': 'CLIENT', 'name': 'processing response from /127.0.0.1 [sharedpool-worker-1]', 'timestamp': 1621005757955001, 'duration': 1885, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+processing response from /127.0.0.1 [sharedpool-worker-1]
+1621005757955001
+1885
+{'traceId': '9359c6f6159ed4af', 'parentId': '9359c6f6159ed4af', 'id': 'c7015d224450ac1c', 'kind': 'CLIENT', 'name': 'executing single-partition query on users [sharedpool-worker-1]', 'timestamp': 1621005757957000, 'duration': 31, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+executing single-partition query on users [sharedpool-worker-1]
+1621005757957000
+31
+{'traceId': '9359c6f6159ed4af', 'parentId': '9359c6f6159ed4af', 'id': '9893772d9d06f7f6', 'kind': 'CLIENT', 'name': 'acquiring sstable references [sharedpool-worker-1]', 'timestamp': 1621005757957001, 'duration': 218, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+acquiring sstable references [sharedpool-worker-1]
+1621005757957001
+218
+{'traceId': '9359c6f6159ed4af', 'parentId': '9359c6f6159ed4af', 'id': 'cf983e9e96a4201f', 'kind': 'CLIENT', 'name': 'skipped 0/0 non-slice-intersecting sstables, included 0 due to tombstones [sharedpool-worker-1]', 'timestamp': 1621005757957002, 'duration': 447, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+skipped 0/0 non-slice-intersecting sstables, included 0 due to tombstones [sharedpool-worker-1]
+1621005757957002
+447
+{'traceId': '9359c6f6159ed4af', 'parentId': '9359c6f6159ed4af', 'id': '19a27aa8de5a20c9', 'kind': 'CLIENT', 'name': 'merged data from memtables and 0 sstables [sharedpool-worker-1]', 'timestamp': 1621005757958000, 'duration': 66, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+merged data from memtables and 0 sstables [sharedpool-worker-1]
+1621005757958000
+66
+{'traceId': '9359c6f6159ed4af', 'parentId': '9359c6f6159ed4af', 'id': '39c35b781b441b55', 'kind': 'CLIENT', 'name': 'read 1 live and 0 tombstone cells [sharedpool-worker-1]', 'timestamp': 1621005757958001, 'duration': 92, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+read 1 live and 0 tombstone cells [sharedpool-worker-1]
+1621005757958001
+92
+{'traceId': '9359c6f6159ed4af', 'parentId': '9359c6f6159ed4af', 'id': '3eb0bc6e68b15263', 'kind': 'CLIENT', 'name': 'reading existing values for cas precondition [sharedpool-worker-3]', 'timestamp': 1621005757956000, 'duration': 2789, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+reading existing values for cas precondition [sharedpool-worker-3]
+1621005757956000
+2789
+{'traceId': 'ac0eb283b8609bff', 'id': 'ac0eb283b8609bff', 'kind': 'CLIENT', 'name': 'insert into cassandra_zipkin_example.users (email, name) values (?, ?) if not exists', 'timestamp': 1621005772201000, 'duration': 15000, 'localEndpoint': {'serviceName': 'cassandra zipkin example', 'ipv4': '192.168.1.17'}}
+insert into cassandra_zipkin_example.users (email, name) values (?, ?) if not exists
+1621005772201000
+15000
+{'traceId': 'ac0eb283b8609bff', 'parentId': 'ac0eb283b8609bff', 'id': '60a8272010abc5a5', 'kind': 'CLIENT', 'name': 'executing single-partition query on paxos [sharedpool-worker-1]', 'timestamp': 1621005772208001, 'duration': 12, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+executing single-partition query on paxos [sharedpool-worker-1]
+1621005772208001
+12
+{'traceId': 'ac0eb283b8609bff', 'parentId': 'ac0eb283b8609bff', 'id': 'd7b3e466ae98d0bb', 'kind': 'CLIENT', 'name': 'acquiring sstable references [sharedpool-worker-1]', 'timestamp': 1621005772208002, 'duration': 23, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+acquiring sstable references [sharedpool-worker-1]
+1621005772208002
+23
+{'traceId': 'ac0eb283b8609bff', 'parentId': 'ac0eb283b8609bff', 'id': '20ad98d84ee3f91b', 'kind': 'CLIENT', 'name': 'merging memtable contents [sharedpool-worker-1]', 'timestamp': 1621005772208003, 'duration': 124, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+merging memtable contents [sharedpool-worker-1]
+1621005772208003
+124
+{'traceId': 'ac0eb283b8609bff', 'parentId': 'ac0eb283b8609bff', 'id': 'ca9d987dd293dd4b', 'kind': 'CLIENT', 'name': 'key cache hit for sstable 2 [sharedpool-worker-1]', 'timestamp': 1621005772208004, 'duration': 309, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+key cache hit for sstable 2 [sharedpool-worker-1]
+1621005772208004
+309
+{'traceId': 'ac0eb283b8609bff', 'parentId': 'ac0eb283b8609bff', 'id': 'f72f339c8cf8601f', 'kind': 'CLIENT', 'name': 'read 1 live and 0 tombstone cells [sharedpool-worker-1]', 'timestamp': 1621005772208005, 'duration': 119, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+read 1 live and 0 tombstone cells [sharedpool-worker-1]
+1621005772208005
+119
+{'traceId': 'ac0eb283b8609bff', 'parentId': 'ac0eb283b8609bff', 'id': '9c0ef8efcd190770', 'kind': 'CLIENT', 'name': 'promising ballot 3fd143f0-b4c8-11eb-9b75-bdb8f372296f [sharedpool-worker-1]', 'timestamp': 1621005772208006, 'duration': 153, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+promising ballot 3fd143f0-b4c8-11eb-9b75-bdb8f372296f [sharedpool-worker-1]
+1621005772208006
+153
+{'traceId': 'ac0eb283b8609bff', 'parentId': 'ac0eb283b8609bff', 'id': 'f008ac61e1e822a3', 'kind': 'CLIENT', 'name': 'paxos_prepare message received from /127.0.0.1 [messagingservice-incoming-/127.0.0.1]', 'timestamp': 1621005772208000, 'duration': 2080, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+paxos_prepare message received from /127.0.0.1 [messagingservice-incoming-/127.0.0.1]
+1621005772208000
+2080
+{'traceId': 'ac0eb283b8609bff', 'parentId': 'ac0eb283b8609bff', 'id': '0fa629f21e78f214', 'kind': 'CLIENT', 'name': 'appending to commitlog [sharedpool-worker-1]', 'timestamp': 1621005772209000, 'duration': 141, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+appending to commitlog [sharedpool-worker-1]
+1621005772209000
+141
+{'traceId': 'ac0eb283b8609bff', 'parentId': 'ac0eb283b8609bff', 'id': 'dd646223aebe37ce', 'kind': 'CLIENT', 'name': 'adding to paxos memtable [sharedpool-worker-1]', 'timestamp': 1621005772209001, 'duration': 976, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+adding to paxos memtable [sharedpool-worker-1]
+1621005772209001
+976
+{'traceId': 'ac0eb283b8609bff', 'parentId': 'ac0eb283b8609bff', 'id': '49d7a522edbd0e3b', 'kind': 'CLIENT', 'name': 'sending paxos_prepare message to localhost/127.0.0.1 [messagingservice-outgoing-localhost/127.0.0.1]', 'timestamp': 1621005772207002, 'duration': 1776, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+sending paxos_prepare message to localhost/127.0.0.1 [messagingservice-outgoing-localhost/127.0.0.1]
+1621005772207002
+1776
+{'traceId': 'ac0eb283b8609bff', 'id': 'ac0eb283b8609bff', 'kind': 'SERVER', 'name': 'query', 'timestamp': 1621005772207000, 'duration': 6839, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}, 'tags': {'client': '/127.0.0.1', 'coordinator': 'localhost/127.0.0.1', 'request': 'Execute CQL3 prepared query', 'sessionId': '3fd143f0-b4c8-11eb-9b75-bdb8f372296f', 'started_at': '2021-05-14T15:22:52.207Z'}}
+query
+1621005772207000
+6839
+{'traceId': 'ac0eb283b8609bff', 'parentId': 'ac0eb283b8609bff', 'id': 'fe88befc2410df7d', 'kind': 'CLIENT', 'name': 'preparing 3fd143f0-b4c8-11eb-9b75-bdb8f372296f [sharedpool-worker-2]', 'timestamp': 1621005772207001, 'duration': 3011, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+preparing 3fd143f0-b4c8-11eb-9b75-bdb8f372296f [sharedpool-worker-2]
+1621005772207001
+3011
+{'traceId': 'ac0eb283b8609bff', 'parentId': 'ac0eb283b8609bff', 'id': '16dde24f3376b3d7', 'kind': 'CLIENT', 'name': 'reading existing values for cas precondition [sharedpool-worker-2]', 'timestamp': 1621005772210002, 'duration': 260, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+reading existing values for cas precondition [sharedpool-worker-2]
+1621005772210002
+260
+{'traceId': 'ac0eb283b8609bff', 'parentId': 'ac0eb283b8609bff', 'id': 'f14c50ef58ee9799', 'kind': 'CLIENT', 'name': 'processing response from /127.0.0.1 [sharedpool-worker-1]', 'timestamp': 1621005772210001, 'duration': 2973, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+processing response from /127.0.0.1 [sharedpool-worker-1]
+1621005772210001
+2973
+{'traceId': 'ac0eb283b8609bff', 'parentId': 'ac0eb283b8609bff', 'id': '5f46fbdc87577960', 'kind': 'CLIENT', 'name': 'read-repair dc_local [sharedpool-worker-2]', 'timestamp': 1621005772210003, 'duration': 2912, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+read-repair dc_local [sharedpool-worker-2]
+1621005772210003
+2912
+{'traceId': 'ac0eb283b8609bff', 'parentId': 'ac0eb283b8609bff', 'id': '0b50e183bd2ec382', 'kind': 'CLIENT', 'name': 'executing single-partition query on users [sharedpool-worker-1]', 'timestamp': 1621005772213000, 'duration': 7, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+executing single-partition query on users [sharedpool-worker-1]
+1621005772213000
+7
+{'traceId': 'ac0eb283b8609bff', 'parentId': 'ac0eb283b8609bff', 'id': '81fb0bf1708b46f2', 'kind': 'CLIENT', 'name': 'acquiring sstable references [sharedpool-worker-1]', 'timestamp': 1621005772213001, 'duration': 54, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+acquiring sstable references [sharedpool-worker-1]
+1621005772213001
+54
+{'traceId': 'ac0eb283b8609bff', 'parentId': 'ac0eb283b8609bff', 'id': '9195aa3e569a6009', 'kind': 'CLIENT', 'name': 'skipped 0/0 non-slice-intersecting sstables, included 0 due to tombstones [sharedpool-worker-1]', 'timestamp': 1621005772213002, 'duration': 112, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+skipped 0/0 non-slice-intersecting sstables, included 0 due to tombstones [sharedpool-worker-1]
+1621005772213002
+112
+{'traceId': 'ac0eb283b8609bff', 'parentId': 'ac0eb283b8609bff', 'id': '2ded9004140c2c58', 'kind': 'CLIENT', 'name': 'merged data from memtables and 0 sstables [sharedpool-worker-1]', 'timestamp': 1621005772213003, 'duration': 22, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+merged data from memtables and 0 sstables [sharedpool-worker-1]
+1621005772213003
+22
+{'traceId': 'ac0eb283b8609bff', 'parentId': 'ac0eb283b8609bff', 'id': '0139612cb00d88c0', 'kind': 'CLIENT', 'name': 'read 1 live and 0 tombstone cells [sharedpool-worker-1]', 'timestamp': 1621005772213004, 'duration': 12, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+read 1 live and 0 tombstone cells [sharedpool-worker-1]
+1621005772213004
+12
+{'traceId': 'c306fd8eb753a088', 'id': 'c306fd8eb753a088', 'kind': 'CLIENT', 'name': 'insert into cassandra_zipkin_example.users (email, name) values (?, ?) if not exists', 'timestamp': 1621005743608000, 'duration': 12000, 'localEndpoint': {'serviceName': 'cassandra zipkin example', 'ipv4': '192.168.1.17'}}
+insert into cassandra_zipkin_example.users (email, name) values (?, ?) if not exists
+1621005743608000
+12000
+{'traceId': 'c306fd8eb753a088', 'parentId': 'c306fd8eb753a088', 'id': '7fa0d1a2597a0768', 'kind': 'CLIENT', 'name': 'executing single-partition query on paxos [sharedpool-worker-2]', 'timestamp': 1621005743615000, 'duration': 12, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+executing single-partition query on paxos [sharedpool-worker-2]
+1621005743615000
+12
+{'traceId': 'c306fd8eb753a088', 'parentId': 'c306fd8eb753a088', 'id': 'f22ad4889a062ad5', 'kind': 'CLIENT', 'name': 'acquiring sstable references [sharedpool-worker-2]', 'timestamp': 1621005743615001, 'duration': 13, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+acquiring sstable references [sharedpool-worker-2]
+1621005743615001
+13
+{'traceId': 'c306fd8eb753a088', 'parentId': 'c306fd8eb753a088', 'id': '7c766c5afb42f28e', 'kind': 'CLIENT', 'name': 'merging memtable contents [sharedpool-worker-2]', 'timestamp': 1621005743615002, 'duration': 111, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+merging memtable contents [sharedpool-worker-2]
+1621005743615002
+111
+{'traceId': 'c306fd8eb753a088', 'parentId': 'c306fd8eb753a088', 'id': '32bf59038a12a03b', 'kind': 'CLIENT', 'name': 'key cache hit for sstable 2 [sharedpool-worker-2]', 'timestamp': 1621005743615003, 'duration': 228, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+key cache hit for sstable 2 [sharedpool-worker-2]
+1621005743615003
+228
+{'traceId': 'c306fd8eb753a088', 'parentId': 'c306fd8eb753a088', 'id': 'cbb4daaf2cb8614c', 'kind': 'CLIENT', 'name': 'read 1 live and 0 tombstone cells [sharedpool-worker-2]', 'timestamp': 1621005743615004, 'duration': 148, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+read 1 live and 0 tombstone cells [sharedpool-worker-2]
+1621005743615004
+148
+{'traceId': 'c306fd8eb753a088', 'parentId': 'c306fd8eb753a088', 'id': '59a6014e819d6ba3', 'kind': 'CLIENT', 'name': 'promising ballot 2ec651e0-b4c8-11eb-9b75-bdb8f372296f [sharedpool-worker-2]', 'timestamp': 1621005743615005, 'duration': 152, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+promising ballot 2ec651e0-b4c8-11eb-9b75-bdb8f372296f [sharedpool-worker-2]
+1621005743615005
+152
+{'traceId': 'c306fd8eb753a088', 'parentId': 'c306fd8eb753a088', 'id': 'd0c539ca4f94649e', 'kind': 'CLIENT', 'name': 'appending to commitlog [sharedpool-worker-2]', 'timestamp': 1621005743615006, 'duration': 196, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+appending to commitlog [sharedpool-worker-2]
+1621005743615006
+196
+{'traceId': 'c306fd8eb753a088', 'parentId': 'c306fd8eb753a088', 'id': '5551a42de2fa7f48', 'kind': 'CLIENT', 'name': 'sending paxos_prepare message to localhost/127.0.0.1 [messagingservice-outgoing-localhost/127.0.0.1]', 'timestamp': 1621005743614002, 'duration': 1806, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+sending paxos_prepare message to localhost/127.0.0.1 [messagingservice-outgoing-localhost/127.0.0.1]
+1621005743614002
+1806
+{'traceId': 'c306fd8eb753a088', 'id': 'c306fd8eb753a088', 'kind': 'SERVER', 'name': 'query', 'timestamp': 1621005743614000, 'duration': 4682, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}, 'tags': {'client': '/127.0.0.1', 'coordinator': 'localhost/127.0.0.1', 'request': 'Execute CQL3 prepared query', 'sessionId': '2ec651e0-b4c8-11eb-9b75-bdb8f372296f', 'started_at': '2021-05-14T15:22:23.614Z'}}
+query
+1621005743614000
+4682
+{'traceId': 'c306fd8eb753a088', 'parentId': 'c306fd8eb753a088', 'id': '7047b48da1728f91', 'kind': 'CLIENT', 'name': 'paxos_prepare message received from /127.0.0.1 [messagingservice-incoming-/127.0.0.1]', 'timestamp': 1621005743614003, 'duration': 1976, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+paxos_prepare message received from /127.0.0.1 [messagingservice-incoming-/127.0.0.1]
+1621005743614003
+1976
+{'traceId': 'c306fd8eb753a088', 'parentId': 'c306fd8eb753a088', 'id': '4ad94402e7db696a', 'kind': 'CLIENT', 'name': 'preparing 2ec651e0-b4c8-11eb-9b75-bdb8f372296f [sharedpool-worker-1]', 'timestamp': 1621005743614001, 'duration': 2918, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+preparing 2ec651e0-b4c8-11eb-9b75-bdb8f372296f [sharedpool-worker-1]
+1621005743614001
+2918
+{'traceId': 'c306fd8eb753a088', 'parentId': 'c306fd8eb753a088', 'id': '2abd12c0d8b0ea3d', 'kind': 'CLIENT', 'name': 'adding to paxos memtable [sharedpool-worker-2]', 'timestamp': 1621005743616000, 'duration': 881, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+adding to paxos memtable [sharedpool-worker-2]
+1621005743616000
+881
+{'traceId': 'c306fd8eb753a088', 'parentId': 'c306fd8eb753a088', 'id': '717b27ecf8918dce', 'kind': 'CLIENT', 'name': 'processing response from /127.0.0.1 [sharedpool-worker-2]', 'timestamp': 1621005743617000, 'duration': 548, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+processing response from /127.0.0.1 [sharedpool-worker-2]
+1621005743617000
+548
+{'traceId': 'c306fd8eb753a088', 'parentId': 'c306fd8eb753a088', 'id': 'ffa04957483ad43d', 'kind': 'CLIENT', 'name': 'executing single-partition query on users [sharedpool-worker-2]', 'timestamp': 1621005743617002, 'duration': 7, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+executing single-partition query on users [sharedpool-worker-2]
+1621005743617002
+7
+{'traceId': 'c306fd8eb753a088', 'parentId': 'c306fd8eb753a088', 'id': '8088fb9a65028738', 'kind': 'CLIENT', 'name': 'acquiring sstable references [sharedpool-worker-2]', 'timestamp': 1621005743617003, 'duration': 79, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+acquiring sstable references [sharedpool-worker-2]
+1621005743617003
+79
+{'traceId': 'c306fd8eb753a088', 'parentId': 'c306fd8eb753a088', 'id': '32e3425944bcbdca', 'kind': 'CLIENT', 'name': 'skipped 0/0 non-slice-intersecting sstables, included 0 due to tombstones [sharedpool-worker-2]', 'timestamp': 1621005743617004, 'duration': 152, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+skipped 0/0 non-slice-intersecting sstables, included 0 due to tombstones [sharedpool-worker-2]
+1621005743617004
+152
+{'traceId': 'c306fd8eb753a088', 'parentId': 'c306fd8eb753a088', 'id': '14af98d4c09a75c8', 'kind': 'CLIENT', 'name': 'reading existing values for cas precondition [sharedpool-worker-1]', 'timestamp': 1621005743617001, 'duration': 1094, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+reading existing values for cas precondition [sharedpool-worker-1]
+1621005743617001
+1094
+{'traceId': 'c306fd8eb753a088', 'parentId': 'c306fd8eb753a088', 'id': 'd89e8912193aa480', 'kind': 'CLIENT', 'name': 'merged data from memtables and 0 sstables [sharedpool-worker-2]', 'timestamp': 1621005743618000, 'duration': 50, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+merged data from memtables and 0 sstables [sharedpool-worker-2]
+1621005743618000
+50
+{'traceId': 'c306fd8eb753a088', 'parentId': 'c306fd8eb753a088', 'id': 'e529563dcb3caa41', 'kind': 'CLIENT', 'name': 'read 1 live and 0 tombstone cells [sharedpool-worker-2]', 'timestamp': 1621005743618001, 'duration': 27, 'localEndpoint': {'serviceName': 'c*:test cluster:localhost', 'ipv4': '192.168.1.17'}}
+read 1 live and 0 tombstone cells [sharedpool-worker-2]
+1621005743618001
+27
+insert into cassandra_zipkin_example.users (email, name) values (?, ?) if not exists
+[0, 26, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 27, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 12, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 22, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 15, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+executing single-partition query on paxos [sharedpool-worker-2]
+[0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+acquiring sstable references [sharedpool-worker-2]
+[0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+merging memtable contents [sharedpool-worker-2]
+[0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+key cache hit for sstable 2 [sharedpool-worker-2]
+[0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+read 1 live and 0 tombstone cells [sharedpool-worker-2]
+[0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+promising ballot 25ecb1e0-b4c8-11eb-9b75-bdb8f372296f [sharedpool-worker-2]
+[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+appending to commitlog [sharedpool-worker-2]
+[0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+adding to paxos memtable [sharedpool-worker-2]
+[0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+sending paxos_prepare message to localhost/127.0.0.1 [messagingservice-outgoing-localhost/127.0.0.1]
+[0, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+paxos_prepare message received from /127.0.0.1 [messagingservice-incoming-/127.0.0.1]
+[0, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+preparing 25ecb1e0-b4c8-11eb-9b75-bdb8f372296f [sharedpool-worker-1]
+[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+query
+[0, 15, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+processing response from /127.0.0.1 [sharedpool-worker-2]
+[0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+executing single-partition query on users [sharedpool-worker-2]
+[0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+skipped 0/0 non-slice-intersecting sstables, included 0 due to tombstones [sharedpool-worker-2]
+[0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+reading existing values for cas precondition [sharedpool-worker-1]
+[0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+merged data from memtables and 0 sstables [sharedpool-worker-2]
+[0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+promising ballot 1d5794f0-b4c8-11eb-9b75-bdb8f372296f [sharedpool-worker-2]
+[0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+preparing 1d5794f0-b4c8-11eb-9b75-bdb8f372296f [sharedpool-worker-1]
+[0, 8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+executing single-partition query on paxos [sharedpool-worker-1]
+[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+acquiring sstable references [sharedpool-worker-1]
+[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+merging memtable contents [sharedpool-worker-1]
+[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+key cache hit for sstable 2 [sharedpool-worker-1]
+[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+read 1 live and 0 tombstone cells [sharedpool-worker-1]
+[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+promising ballot 3751f8f0-b4c8-11eb-9b75-bdb8f372296f [sharedpool-worker-1]
+[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+appending to commitlog [sharedpool-worker-1]
+[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+adding to paxos memtable [sharedpool-worker-1]
+[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+preparing 3751f8f0-b4c8-11eb-9b75-bdb8f372296f [sharedpool-worker-3]
+[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+processing response from /127.0.0.1 [sharedpool-worker-1]
+[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+executing single-partition query on users [sharedpool-worker-1]
+[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+skipped 0/0 non-slice-intersecting sstables, included 0 due to tombstones [sharedpool-worker-1]
+[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+merged data from memtables and 0 sstables [sharedpool-worker-1]
+[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+reading existing values for cas precondition [sharedpool-worker-3]
+[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+promising ballot 3fd143f0-b4c8-11eb-9b75-bdb8f372296f [sharedpool-worker-1]
+[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+preparing 3fd143f0-b4c8-11eb-9b75-bdb8f372296f [sharedpool-worker-2]
+[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+reading existing values for cas precondition [sharedpool-worker-2]
+[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+read-repair dc_local [sharedpool-worker-2]
+[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+promising ballot 2ec651e0-b4c8-11eb-9b75-bdb8f372296f [sharedpool-worker-2]
+[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+preparing 2ec651e0-b4c8-11eb-9b75-bdb8f372296f [sharedpool-worker-1]
+[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+cassandra7330
+[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1000, 1000, 1000, 1000, 1000, 1000, 1000, 1000, 1000, 1000, 1000, 1000, 1000, 1000, 1000, 1000, 1000, 1000, 1000, 1000, 1000, 1000, 1000, 1000, 1000, 1000, 1000, 1000, 1000, 1000, 1000, 1000, 1000, 1000, 1000, 1000, 1000, 1000, 1000, 1000, 1000, 1000, 1000, 1000, 1000, 1000, 1000, 1000, 1000, 1000, 1000, 1000, 1000, 1000, 1000, 1000, 1000, 1000, 1000, 1000]
+
+
+==================================================
+
+步骤: mi.py
+状态: success
+输出:
+	38.2
+	38.2
+	10.5
+	20.5
+	48.0
+	30.6
+	7.5
+	7.5
+	4.5
+	19.9
+	4.2
+	4.5
+	4.4
+	14.8
+	45.0
+	58.4
+	12.7
+	6.2
+	5.2
+	4.3
+	5.2
+	5.3
+	4.7
+	3.3
+	27.0
+	39.7
+	12.3
+	5.7
+	13.4
+	62.8
+	43.4
+	7.5
+	5.2
+	43.5
+	19.3
+	36.7
+	27.4
+	9.2
+	7.2
+	4.5
+	4.0
+	4.2
+	3.5
+	10.5
+	54.9
+	15.3
+	39.2
+	11.5
+	6.7
+	8.2
+	3.7
+	4.5
+	3.5
+	4.0
+	3.7
+	3.7
+	27.7
+	35.3
+	48.3
+	18.2
+	6.7
+	14.9
+	20.0
+	9.5
+	32.2
+	29.4
+	10.8
+	48.0
+	29.6
+	49.5
+	56.4
+	45.4
+	51.7
+	55.7
+	58.7
+	58.1
+	67.3
+	65.2
+	77.0
+	80.6
+	77.2
+	71.1
+	61.5
+	69.4
+	60.8
+	61.7
+	73.8
+	66.0
+	64.4
+	64.2
+	80.7
+	81.3
+	71.1
+	64.1
+	58.0
+	60.5
+	65.8
+	65.0
+	63.0
+	80.3
+	70.1
+	63.4
+	64.8
+	65.9
+	58.6
+	63.8
+	60.3
+	58.1
+	66.5
+	74.7
+	74.7
+	64.4
+	65.3
+	62.3
+	76.4
+	63.3
+	62.0
+	56.5
+	56.2
+	79.7
+	73.5
+	66.4
+	62.9
+	63.5
+	62.5
+	79.6
+	69.0
+	60.4
+number of invoked functions: 41
+number of invoked functions: 41
+index of root cause functions: 40
+41
+41
+127
+127
+Mutual information: 0.0940 
+Mutual information: 0.0487 
+Mutual information: 0.0487 
+Mutual information: 0.0487 
+Mutual information: 0.0487 
+Mutual information: 0.0487 
+Mutual information: 0.0235 
+Mutual information: 0.0487 
+Mutual information: 0.0487 
+Mutual information: 0.0838 
+Mutual information: 0.0889 
+Mutual information: 0.0235 
+Mutual information: 0.0889 
+Mutual information: 0.0487 
+Mutual information: 0.0487 
+Mutual information: 0.0487 
+Mutual information: 0.0487 
+Mutual information: 0.0487 
+Mutual information: 0.0158 
+Mutual information: 0.0158 
+Mutual information: 0.0300 
+Mutual information: 0.0300 
+Mutual information: 0.0300 
+Mutual information: 0.0300 
+Mutual information: 0.0300 
+Mutual information: 0.0179 
+Mutual information: 0.0300 
+Mutual information: 0.0300 
+Mutual information: 0.0179 
+Mutual information: 0.0354 
+Mutual information: 0.0300 
+Mutual information: 0.0300 
+Mutual information: 0.0300 
+Mutual information: 0.0179 
+Mutual information: 0.0179 
+Mutual information: 0.0179 
+Mutual information: 0.0179 
+Mutual information: 0.0179 
+Mutual information: 0.0235 
+Mutual information: 0.0235 
+Mutual information: 0.2875 
+the rank of root cause function is: 1
+xx percent higher than average: 549.6600873398226
+the rank of root cause function is: 1
+xx percent higher than average: 1509.5607496331588
+the rank of root cause function is: 1
+xx percent higher than average: 1600.5511394004416
+['1621005713', '1621005714', '1621005715', '1621005716', '1621005717', '1621005718', '1621005719', '1621005720', '1621005721', '1621005722', '1621005723', '1621005724', '1621005725', '1621005726', '1621005727', '1621005728', '1621005729', '1621005730', '1621005731', '1621005732', '1621005733', '1621005734', '1621005735', '1621005736', '1621005737', '1621005738', '1621005739', '1621005740', '1621005741', '1621005742', '1621005743', '1621005744', '1621005745', '1621005746', '1621005747', '1621005748', '1621005749', '1621005750', '1621005751', '1621005752', '1621005753', '1621005754', '1621005755', '1621005756', '1621005757', '1621005758', '1621005759', '1621005760', '1621005761', '1621005762', '1621005763', '1621005764', '1621005765', '1621005766', '1621005767', '1621005768', '1621005769', '1621005770', '1621005771', '1621005772', '1621005773', '1621005774', '1621005775', '1621005776', '1621005777', '1621005778', '1621005779', '1621005780', '1621005781', '1621005782', '1621005783', '1621005784', '1621005785', '1621005786', '1621005787', '1621005788', '1621005789', '1621005790', '1621005791', '1621005792', '1621005793', '1621005794', '1621005795', '1621005796', '1621005797', '1621005798', '1621005799', '1621005800', '1621005801', '1621005802', '1621005803', '1621005804', '1621005805', '1621005806', '1621005807', '1621005808', '1621005809', '1621005810', '1621005811', '1621005812', '1621005813', '1621005814', '1621005815', '1621005816', '1621005817', '1621005818', '1621005819', '1621005820', '1621005821', '1621005822', '1621005823', '1621005824', '1621005825', '1621005826', '1621005827', '1621005828', '1621005829', '1621005830', '1621005831', '1621005832', '1621005833', '1621005834', '1621005835', '1621005836', '1621005837', '1621005838', '1621005839']
+['23:21:53', '23:21:54', '23:21:55', '23:21:56', '23:21:57', '23:21:58', '23:21:59', '23:22:00', '23:22:01', '23:22:02', '23:22:03', '23:22:04', '23:22:05', '23:22:06', '23:22:07', '23:22:08', '23:22:09', '23:22:10', '23:22:11', '23:22:12', '23:22:13', '23:22:14', '23:22:15', '23:22:16', '23:22:17', '23:22:18', '23:22:19', '23:22:20', '23:22:21', '23:22:22', '23:22:23', '23:22:24', '23:22:25', '23:22:26', '23:22:27', '23:22:28', '23:22:29', '23:22:30', '23:22:31', '23:22:32', '23:22:33', '23:22:34', '23:22:35', '23:22:36', '23:22:37', '23:22:38', '23:22:39', '23:22:40', '23:22:41', '23:22:42', '23:22:43', '23:22:44', '23:22:45', '23:22:46', '23:22:47', '23:22:48', '23:22:49', '23:22:50', '23:22:51', '23:22:52', '23:22:53', '23:22:54', '23:22:55', '23:22:56', '23:22:57', '23:22:58', '23:22:59', '23:23:00', '23:23:01', '23:23:02', '23:23:03', '23:23:04', '23:23:05', '23:23:06', '23:23:07', '23:23:08', '23:23:09', '23:23:10', '23:23:11', '23:23:12', '23:23:13', '23:23:14', '23:23:15', '23:23:16', '23:23:17', '23:23:18', '23:23:19', '23:23:20', '23:23:21', '23:23:22', '23:23:23', '23:23:24', '23:23:25', '23:23:26', '23:23:27', '23:23:28', '23:23:29', '23:23:30', '23:23:31', '23:23:32', '23:23:33', '23:23:34', '23:23:35', '23:23:36', '23:23:37', '23:23:38', '23:23:39', '23:23:40', '23:23:41', '23:23:42', '23:23:43', '23:23:44', '23:23:45', '23:23:46', '23:23:47', '23:23:48', '23:23:49', '23:23:50', '23:23:51', '23:23:52', '23:23:53', '23:23:54', '23:23:55', '23:23:56', '23:23:57', '23:23:58', '23:23:59']
+causal analysis time: 
+0.18042540550231934
+
+错误:
+D:\miniconda3\envs\logprocessing\lib\site-packages\sklearn\metrics\cluster\_supervised.py:66: UserWarning: Clustering metrics expects discrete values but received continuous values for label, and continuous values for target
+  warnings.warn(msg, UserWarning)
+D:\miniconda3\envs\logprocessing\lib\site-packages\sklearn\metrics\cluster\_supervised.py:66: UserWarning: Clustering metrics expects discrete values but received continuous values for label, and continuous values for target
+  warnings.warn(msg, UserWarning)
+D:\miniconda3\envs\logprocessing\lib\site-packages\sklearn\metrics\cluster\_supervised.py:66: UserWarning: Clustering metrics expects discrete values but received continuous values for label, and continuous values for target
+  warnings.warn(msg, UserWarning)
+D:\miniconda3\envs\logprocessing\lib\site-packages\sklearn\metrics\cluster\_supervised.py:66: UserWarning: Clustering metrics expects discrete values but received continuous values for label, and continuous values for target
+  warnings.warn(msg, UserWarning)
+D:\miniconda3\envs\logprocessing\lib\site-packages\sklearn\metrics\cluster\_supervised.py:66: UserWarning: Clustering metrics expects discrete values but received continuous values for label, and continuous values for target
+  warnings.warn(msg, UserWarning)
+D:\miniconda3\envs\logprocessing\lib\site-packages\sklearn\metrics\cluster\_supervised.py:66: UserWarning: Clustering metrics expects discrete values but received continuous values for label, and continuous values for target
+  warnings.warn(msg, UserWarning)
+D:\miniconda3\envs\logprocessing\lib\site-packages\sklearn\metrics\cluster\_supervised.py:66: UserWarning: Clustering metrics expects discrete values but received binary values for label, and continuous values for target
+  warnings.warn(msg, UserWarning)
+D:\miniconda3\envs\logprocessing\lib\site-packages\sklearn\metrics\cluster\_supervised.py:66: UserWarning: Clustering metrics expects discrete values but received continuous values for label, and continuous values for target
+  warnings.warn(msg, UserWarning)
+D:\miniconda3\envs\logprocessing\lib\site-packages\sklearn\metrics\cluster\_supervised.py:66: UserWarning: Clustering metrics expects discrete values but received continuous values for label, and continuous values for target
+  warnings.warn(msg, UserWarning)
+D:\miniconda3\envs\logprocessing\lib\site-packages\sklearn\metrics\cluster\_supervised.py:66: UserWarning: Clustering metrics expects discrete values but received continuous values for label, and continuous values for target
+  warnings.warn(msg, UserWarning)
+D:\miniconda3\envs\logprocessing\lib\site-packages\sklearn\metrics\cluster\_supervised.py:66: UserWarning: Clustering metrics expects discrete values but received continuous values for label, and continuous values for target
+  warnings.warn(msg, UserWarning)
+D:\miniconda3\envs\logprocessing\lib\site-packages\sklearn\metrics\cluster\_supervised.py:66: UserWarning: Clustering metrics expects discrete values but received binary values for label, and continuous values for target
+  warnings.warn(msg, UserWarning)
+D:\miniconda3\envs\logprocessing\lib\site-packages\sklearn\metrics\cluster\_supervised.py:66: UserWarning: Clustering metrics expects discrete values but received continuous values for label, and continuous values for target
+  warnings.warn(msg, UserWarning)
+D:\miniconda3\envs\logprocessing\lib\site-packages\sklearn\metrics\cluster\_supervised.py:66: UserWarning: Clustering metrics expects discrete values but received continuous values for label, and continuous values for target
+  warnings.warn(msg, UserWarning)
+D:\miniconda3\envs\logprocessing\lib\site-packages\sklearn\metrics\cluster\_supervised.py:66: UserWarning: Clustering metrics expects discrete values but received continuous values for label, and continuous values for target
+  warnings.warn(msg, UserWarning)
+D:\miniconda3\envs\logprocessing\lib\site-packages\sklearn\metrics\cluster\_supervised.py:66: UserWarning: Clustering metrics expects discrete values but received continuous values for label, and continuous values for target
+  warnings.warn(msg, UserWarning)
+D:\miniconda3\envs\logprocessing\lib\site-packages\sklearn\metrics\cluster\_supervised.py:66: UserWarning: Clustering metrics expects discrete values but received continuous values for label, and continuous values for target
+  warnings.warn(msg, UserWarning)
+D:\miniconda3\envs\logprocessing\lib\site-packages\sklearn\metrics\cluster\_supervised.py:66: UserWarning: Clustering metrics expects discrete values but received continuous values for label, and continuous values for target
+  warnings.warn(msg, UserWarning)
+D:\miniconda3\envs\logprocessing\lib\site-packages\sklearn\metrics\cluster\_supervised.py:66: UserWarning: Clustering metrics expects discrete values but received binary values for label, and continuous values for target
+  warnings.warn(msg, UserWarning)
+D:\miniconda3\envs\logprocessing\lib\site-packages\sklearn\metrics\cluster\_supervised.py:66: UserWarning: Clustering metrics expects discrete values but received binary values for label, and continuous values for target
+  warnings.warn(msg, UserWarning)
+D:\miniconda3\envs\logprocessing\lib\site-packages\sklearn\metrics\cluster\_supervised.py:66: UserWarning: Clustering metrics expects discrete values but received continuous values for label, and continuous values for target
+  warnings.warn(msg, UserWarning)
+D:\miniconda3\envs\logprocessing\lib\site-packages\sklearn\metrics\cluster\_supervised.py:66: UserWarning: Clustering metrics expects discrete values but received continuous values for label, and continuous values for target
+  warnings.warn(msg, UserWarning)
+D:\miniconda3\envs\logprocessing\lib\site-packages\sklearn\metrics\cluster\_supervised.py:66: UserWarning: Clustering metrics expects discrete values but received continuous values for label, and continuous values for target
+  warnings.warn(msg, UserWarning)
+D:\miniconda3\envs\logprocessing\lib\site-packages\sklearn\metrics\cluster\_supervised.py:66: UserWarning: Clustering metrics expects discrete values but received continuous values for label, and continuous values for target
+  warnings.warn(msg, UserWarning)
+D:\miniconda3\envs\logprocessing\lib\site-packages\sklearn\metrics\cluster\_supervised.py:66: UserWarning: Clustering metrics expects discrete values but received continuous values for label, and continuous values for target
+  warnings.warn(msg, UserWarning)
+D:\miniconda3\envs\logprocessing\lib\site-packages\sklearn\metrics\cluster\_supervised.py:66: UserWarning: Clustering metrics expects discrete values but received binary values for label, and continuous values for target
+  warnings.warn(msg, UserWarning)
+D:\miniconda3\envs\logprocessing\lib\site-packages\sklearn\metrics\cluster\_supervised.py:66: UserWarning: Clustering metrics expects discrete values but received continuous values for label, and continuous values for target
+  warnings.warn(msg, UserWarning)
+D:\miniconda3\envs\logprocessing\lib\site-packages\sklearn\metrics\cluster\_supervised.py:66: UserWarning: Clustering metrics expects discrete values but received continuous values for label, and continuous values for target
+  warnings.warn(msg, UserWarning)
+D:\miniconda3\envs\logprocessing\lib\site-packages\sklearn\metrics\cluster\_supervised.py:66: UserWarning: Clustering metrics expects discrete values but received binary values for label, and continuous values for target
+  warnings.warn(msg, UserWarning)
+D:\miniconda3\envs\logprocessing\lib\site-packages\sklearn\metrics\cluster\_supervised.py:66: UserWarning: Clustering metrics expects discrete values but received continuous values for label, and continuous values for target
+  warnings.warn(msg, UserWarning)
+D:\miniconda3\envs\logprocessing\lib\site-packages\sklearn\metrics\cluster\_supervised.py:66: UserWarning: Clustering metrics expects discrete values but received continuous values for label, and continuous values for target
+  warnings.warn(msg, UserWarning)
+D:\miniconda3\envs\logprocessing\lib\site-packages\sklearn\metrics\cluster\_supervised.py:66: UserWarning: Clustering metrics expects discrete values but received continuous values for label, and continuous values for target
+  warnings.warn(msg, UserWarning)
+D:\miniconda3\envs\logprocessing\lib\site-packages\sklearn\metrics\cluster\_supervised.py:66: UserWarning: Clustering metrics expects discrete values but received continuous values for label, and continuous values for target
+  warnings.warn(msg, UserWarning)
+D:\miniconda3\envs\logprocessing\lib\site-packages\sklearn\metrics\cluster\_supervised.py:66: UserWarning: Clustering metrics expects discrete values but received binary values for label, and continuous values for target
+  warnings.warn(msg, UserWarning)
+D:\miniconda3\envs\logprocessing\lib\site-packages\sklearn\metrics\cluster\_supervised.py:66: UserWarning: Clustering metrics expects discrete values but received binary values for label, and continuous values for target
+  warnings.warn(msg, UserWarning)
+D:\miniconda3\envs\logprocessing\lib\site-packages\sklearn\metrics\cluster\_supervised.py:66: UserWarning: Clustering metrics expects discrete values but received binary values for label, and continuous values for target
+  warnings.warn(msg, UserWarning)
+D:\miniconda3\envs\logprocessing\lib\site-packages\sklearn\metrics\cluster\_supervised.py:66: UserWarning: Clustering metrics expects discrete values but received binary values for label, and continuous values for target
+  warnings.warn(msg, UserWarning)
+D:\miniconda3\envs\logprocessing\lib\site-packages\sklearn\metrics\cluster\_supervised.py:66: UserWarning: Clustering metrics expects discrete values but received binary values for label, and continuous values for target
+  warnings.warn(msg, UserWarning)
+D:\miniconda3\envs\logprocessing\lib\site-packages\sklearn\metrics\cluster\_supervised.py:66: UserWarning: Clustering metrics expects discrete values but received binary values for label, and continuous values for target
+  warnings.warn(msg, UserWarning)
+D:\miniconda3\envs\logprocessing\lib\site-packages\sklearn\metrics\cluster\_supervised.py:66: UserWarning: Clustering metrics expects discrete values but received binary values for label, and continuous values for target
+  warnings.warn(msg, UserWarning)
+D:\miniconda3\envs\logprocessing\lib\site-packages\sklearn\metrics\cluster\_supervised.py:66: UserWarning: Clustering metrics expects discrete values but received continuous values for label, and continuous values for target
+  warnings.warn(msg, UserWarning)
+
+
+==================================================
+
+num_functions: 41
+root_cause_index: 40
+Mutual information: 1
+person coefficient: 1
+Spearmans correlation: 1
+analysis_time: 
